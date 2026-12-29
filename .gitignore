@@ -1,0 +1,21 @@
+# .NET build artifacts
+bin/
+obj/
+
+# Native C++ build artifacts
+native/StlExporter/build/
+
+# Secrets & local environment files (never commit API keys)
+.env
+.env.*
+*.key
+appsettings.local.json
+secrets.json
+
+# IDE / OS noise
+.vs/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+.vscode/

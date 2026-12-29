@@ -1,0 +1,9 @@
+{
+  "Leg1LengthMm": 200,
+  "Leg2LengthMm": 120,
+  "WidthMm": 60,
+  "ThicknessMm": 5,
+  "BendRadiusMm": 4,
+  "HoleDiameterMm": 10,
+  "HolesPerLeg": 3
+}
