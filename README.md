@@ -12,6 +12,21 @@ The implementation provides:
 - OpenCascade 3D geometry, STL and B-REP outputs.
 - A millimetre DXF technical drawing with views, dimensions and a title block.
 - Final volume, steel mass and total mounting-hole calculations.
+## Application Preview
+
+### Application Dashboard
+![Application Dashboard](docs/images/application-dashboard.png)
+
+### Natural Language Input
+Describe the required bracket in plain English. The application extracts the engineering parameters.
+
+![Natural Language Input](docs/images/nlp-input.png)
+
+### Generated 3D Model
+![Generated 3D Bracket](docs/images/generated-3d-bracket.png)
+
+### Generated 2D Engineering Drawing
+![Generated DXF Drawing](docs/images/generated-2d-drawing.png)
 
 ## Technology Stack
 
