@@ -19,3 +19,10 @@ secrets.json
 Thumbs.db
 .DS_Store
 .vscode/
+
+# Temporary OCCT diagnostic files
+ApiInspection.cs
+ArcTest.cs
+FuseTest.cs
+InspectOcct.txt
+WireTest.cs
